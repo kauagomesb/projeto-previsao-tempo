@@ -2,8 +2,8 @@ package app;
 
 import java.util.Scanner;
 
-import model.WeatherService;
-import service.Weather;
+import model.Weather;
+import service.WeatherService;
 
 public class Main {
     public static void main (String[] args){
