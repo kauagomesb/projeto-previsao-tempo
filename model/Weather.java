@@ -1,4 +1,4 @@
-package service;
+package model;
 
 public class Weather {
     private double temperatura;
