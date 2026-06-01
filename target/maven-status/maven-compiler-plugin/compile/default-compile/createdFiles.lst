@@ -1,0 +1,3 @@
+service\WeatherService.class
+app\Main.class
+model\Weather.class
